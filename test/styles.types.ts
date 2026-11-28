@@ -10,7 +10,7 @@ const button = styles([
 type ButtonProps = StyleProps<typeof button>;
 
 const selection: ButtonProps = { variant: "secondary", disabled: false };
-const classes: string = button(selection);
+button(selection) satisfies string;
 button();
 button({ variant: "danger", disabled: null });
 button({ variant: null });
