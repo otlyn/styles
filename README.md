@@ -125,6 +125,22 @@ export function Button({
 For example, `<Button size="sm" className="bg-red-600">Save</Button>` replaces
 `bg-blue-600` with `bg-red-600` and keeps the rounding and small-size padding.
 
+## Tailwind CSS IntelliSense in VS Code
+
+Install the [Tailwind CSS IntelliSense extension](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss).
+In your project's `.vscode/settings.json`, add `styles` to
+[`tailwindCSS.classFunctions`](https://github.com/tailwindlabs/tailwindcss-intellisense#tailwindcssclassfunctions):
+
+```json
+{
+  "tailwindCSS.classFunctions": ["styles"]
+}
+```
+
+Tailwind IntelliSense may also treat selector strings as classes.
+
+For formatting, see the [Prettier setup for Tailwind CSS](https://github.com/otlyn/prettier-styles#tailwind-css).
+
 ## Development
 
 From a local clone, install dependencies and run the checks:
